@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>東京営業所のご紹介 - 株式会社グリーンロジスティックス</title>
+<meta property="og:title" content="東京営業所のご紹介 - 株式会社グリーンロジスティックス">
+<meta property="og:description" content="板橋区・浮間舟渡。ガラスびんづくりを支えるチームで一緒に働きませんか？">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap');
+  
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  
+  body {
+    font-family: 'Noto Sans JP', sans-serif;
+    color: #333;
+    line-height: 1.8;
+    background: #fafafa;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    background: linear-gradient(135deg, #1b6d3d, #2a9d5c);
+    color: white;
+    padding: 60px 24px 48px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+
+  .hero::after {
+    content: "";
+    position: absolute;
+    bottom: -60px; left: -30px;
+    width: 160px; height: 160px;
+    background: rgba(255,255,255,0.04);
+    border-radius: 50%;
+  }
+
+  .hero .company-name {
+    font-size: 13px;
+    letter-spacing: 2px;
+    opacity: 0.8;
+    margin-bottom: 12px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 20px;
+    line-height: 1.4;
+  }
+
+  .hero .catch {
+    font-size: 16px;
+    font-weight: 500;
+    opacity: 0.9;
+    line-height: 1.6;
+  }
+
+  .hero .badge-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+  }
+
+  .hero .badge {
+    background: rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  /* ===== CONTAINER ===== */
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* ===== SECTION ===== */
+  .section {
+    padding: 40px 0;
+  }
+
+  .section-title {
+    font-size: 20px;
+    font-weight: 900;
+    color: #1b6d3d;
+    margin-bottom: 24px;
+    padding-left: 16px;
+    border-left: 4px solid #2a9d5c;
+  }
+
+  /* ===== WORK CARDS ===== */
+  .work-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .work-card {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .work-icon {
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+  }
+
+  .work-icon.inspect { background: #e8f5e9; }
+  .work-icon.transport { background: #e3f2fd; }
+
+  .work-card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #1b6d3d;
+  }
+
+  .work-card p {
+    font-size: 14px;
+    color: #666;
+  }
+
+  /* ===== NUMBERS ===== */
+  .numbers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+
+  .number-item {
+    background: white;
+    border-radius: 14px;
+    padding: 20px 12px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+
+  .number-item .icon {
+    font-size: 28px;
+    margin-bottom: 8px;
+  }
+
+  .number-item .num {
+    font-size: 22px;
+    font-weight: 900;
+    color: #1b6d3d;
+    line-height: 1.1;
+  }
+
+  .number-item .unit {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1b6d3d;
+  }
+
+  .number-item .label {
+    font-size: 12px;
+    color: #888;
+    margin-top: 4px;
+  }
+
+  /* ===== PERSON CARDS ===== */
+  .person-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .person-item {
+    background: white;
+    border-radius: 14px;
+    padding: 20px 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .person-icon {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #e8f5e9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+  }
+
+  .person-item p {
+    font-size: 14px;
+    color: #555;
+  }
+
+  .person-item strong {
+    color: #1b6d3d;
+  }
+
+  /* ===== POINT LIST ===== */
+  .point-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .point-item {
+    background: white;
+    border-radius: 14px;
+    padding: 20px 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+
+  .point-item .emoji {
+    font-size: 24px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .point-item h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 4px;
+  }
+
+  .point-item p {
+    font-size: 13px;
+    color: #777;
+  }
+
+  /* ===== ACCESS ===== */
+  .access-info {
+    background: white;
+    border-radius: 14px;
+    padding: 20px 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+
+  .access-row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-size: 14px;
+  }
+
+  .access-row .label {
+    flex-shrink: 0;
+    width: 72px;
+    font-weight: 700;
+    color: #555;
+  }
+
+  .access-row .value {
+    flex: 1;
+    color: #333;
+  }
+
+  .map-link {
+    display: inline-block;
+    background: #f0f7f2;
+    color: #1b6d3d;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    border: 1px solid #c8e6d1;
+    margin-top: 8px;
+    transition: background 0.2s;
+  }
+
+  .map-link:hover {
+    background: #e1f0e5;
+  }
+
+  /* ===== CTA ===== */
+  .cta-section {
+    background: linear-gradient(135deg, #1b6d3d, #2a9d5c);
+    border-radius: 20px;
+    padding: 36px 24px;
+    text-align: center;
+    color: white;
+    margin: 40px 0;
+  }
+
+  .cta-section h2 {
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 12px;
+  }
+
+  .cta-section p {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-bottom: 20px;
+  }
+
+  .cta-phone {
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+  }
+
+  .cta-phone a { color: white; text-decoration: none; }
+
+  .cta-email { font-size: 15px; margin-bottom: 20px; }
+
+  .cta-email a { color: white; font-weight: 700; }
+
+  .cta-name { font-size: 13px; opacity: 0.8; }
+
+  /* ===== FOOTER ===== */
+  .footer {
+    text-align: center;
+    padding: 24px;
+    font-size: 12px;
+    color: #bbb;
+  }
+
+  @media (max-width: 480px) {
+    .hero h1 { font-size: 22px; }
+    .numbers-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .number-item .num { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="company-name">株式会社グリーンロジスティックス</div>
+  <h1>東京営業所のご紹介</h1>
+  <div class="catch">ガラスびんづくりを、裏方から支える。<br>まじめにコツコツ、10年以上続くチームです。</div>
+  <div class="badge-row">
+    <span class="badge">板橋区・浮間舟渡</span>
+    <span class="badge">未経験歓迎</span>
+    <span class="badge">女性スタッフ在籍</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="section">
+    <h2 class="section-title">私たちの仕事</h2>
+    <p style="font-size:14px; color:#666; margin-bottom:16px;">
+      第一硝子株式会社の工場内で、ガラスびんの品質を守る仕事をしています。
+    </p>
+    <div class="work-cards">
+      <div class="work-card">
+        <div class="work-icon inspect">🔍</div>
+        <div>
+          <h3>検査・チェッカー業務</h3>
+          <p>製造ラインから出てくるガラスびんを目視で検査。キズや気泡がないか、ひとつひとつ丁寧にチェックします。人の目で見つける大事な仕事です。</p>
+        </div>
+      </div>
+      <div class="work-card">
+        <div class="work-icon transport">📦</div>
+        <div>
+          <h3>製品・プリフォームの運搬</h3>
+          <p>製品やプリフォームの運搬、フォークリフトを使った物流管理を行います。工場の「動脈」を支えるポジションです。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">数字で見る東京営業所</h2>
+    <div class="numbers-grid">
+      <div class="number-item">
+        <div class="icon">🤝</div>
+        <div class="num">10<span class="unit">年以上</span></div>
+        <div class="label">取引実績</div>
+      </div>
+      <div class="number-item">
+        <div class="icon">👥</div>
+        <div class="num">27<span class="unit">名</span></div>
+        <div class="label">チーム体制</div>
+      </div>
+      <div class="number-item">
+        <div class="icon">🏭</div>
+        <div class="num">24<span class="unit">h</span></div>
+        <div class="label">2交代稼働</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">こんな人が活躍しています</h2>
+    <div class="person-list">
+      <div class="person-item">
+        <div class="person-icon">🚚</div>
+        <p><strong>異業種・中途入社が中心</strong>。前職が異なる業界から転職したメンバーも、現場で少しずつ仕事を覚えて活躍しています。</p>
+      </div>
+      <div class="person-item">
+        <div class="person-icon">👩</div>
+        <p><strong>女性スタッフも在籍</strong>。男女問わず、それぞれの役割で「コツコツ」を形にするメンバーが揃っています。</p>
+      </div>
+      <div class="person-item">
+        <div class="person-icon">🚛</div>
+        <p><strong>フォークリフト経験者</strong>。即戦力として、製品の動きをスムーズにコントロールしてくれています。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">働く環境</h2>
+    <div class="point-list">
+      <div class="point-item">
+        <div class="emoji">🔄</div>
+        <div>
+          <h3>24時間2交代制</h3>
+          <p>工場は24時間稼働。生活リズムを安定させやすいシフト制で、計画的に働けます。</p>
+        </div>
+      </div>
+      <div class="point-item">
+        <div class="emoji">🗣️</div>
+        <div>
+          <h3>みんなで守る、みんなの現場</h3>
+          <p>私たちの仕事は、工程の連携がとても重要です。だからこそ、日々の報告や相談を欠かさないようにしています。仲間に「今の状況」を伝えることが、現場の安全とスムーズな作業に繋がります。声をかけ合えるチームを目指しています。</p>
+        </div>
+      </div>
+      <div class="point-item">
+        <div class="emoji">🏢</div>
+        <div>
+          <h3>歴史あるメーカーとの強固な信頼関係</h3>
+          <p>取引先である第一硝子株式会社様は1941年創業。10年以上にわたるパートナーシップがあり、構内という整った環境で、腰を据えて長く働くことができます。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">アクセス</h2>
+    <div class="access-info">
+      <div class="access-row">
+        <div class="label">所在地</div>
+        <div class="value">東京都板橋区舟渡2-9-8<br>第一硝子株式会社 構内</div>
+      </div>
+      <div class="access-row">
+        <div class="label">最寄り駅</div>
+        <div class="value">JR埼京線「浮間舟渡駅」徒歩 約8分</div>
+      </div>
+      <div style="text-align: center;">
+        <a href="https://www.google.com/maps/search/?api=1&query=東京都板橋区舟渡2-9-8" class="map-link" target="_blank">📍 Googleマップで見る</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta-section">
+    <h2>一緒に働きませんか？</h2>
+    <p>まずはお気軽にお電話、またはメールにてご連絡ください。<br>見学だけでもOKです。</p>
+    <div class="cta-phone"><a href="tel:03-3969-3122">03-3969-3122</a></div>
+    <div class="cta-email"><a href="mailto:ita@greenp-kawase.co.jp">ita@greenp-kawase.co.jp</a></div>
+    <div class="cta-name">株式会社グリーンロジスティックス 東京営業所</div>
+  </div>
+
+</div>
+
+<div class="footer">
+  株式会社グリーンロジスティックス 東京営業所
+</div>
+
+</body>
+</html>
